@@ -1,140 +1,92 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Your Name | Animator & Artist</title>
-
+<title>LunaArtSoul - Publishing Platform</title>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 
 <style>
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:'Poppins',sans-serif;
-}
-
 body{
-background:#0f0f0f;
-color:#fff;
+margin:0;
+font-family:'Poppins',sans-serif;
+background:#0f172a;
+color:white;
 }
 
 header{
-position:fixed;
-width:100%;
-background:#111;
-padding:15px 50px;
 display:flex;
 justify-content:space-between;
 align-items:center;
-z-index:1000;
+padding:20px 50px;
+background:#020617;
 }
 
 header h1{
-color:#00f2ff;
+color:#38bdf8;
 }
 
 nav a{
-color:#fff;
-margin-left:25px;
+color:white;
 text-decoration:none;
-transition:0.3s;
-}
-
-nav a:hover{
-color:#00f2ff;
+margin-left:20px;
 }
 
 .hero{
-height:100vh;
-display:flex;
-flex-direction:column;
-justify-content:center;
-align-items:center;
 text-align:center;
-background:linear-gradient(to right,#000000,#1a1a1a);
-padding:20px;
+padding:100px 20px;
+background:linear-gradient(to right,#0f172a,#1e293b);
 }
 
 .hero h2{
-font-size:50px;
-margin-bottom:20px;
-}
-
-.hero p{
-font-size:20px;
-color:#ccc;
-margin-bottom:30px;
+font-size:40px;
 }
 
 .btn{
-padding:12px 30px;
-background:#00f2ff;
-color:#000;
+background:#38bdf8;
+padding:12px 25px;
+border-radius:25px;
 text-decoration:none;
-border-radius:30px;
-font-weight:600;
-transition:0.3s;
+color:black;
+font-weight:bold;
 }
 
-.btn:hover{
-background:#fff;
-}
-
-section{
-padding:100px 50px;
-}
-
-.section-title{
-text-align:center;
-margin-bottom:50px;
-font-size:35px;
-color:#00f2ff;
-}
-
-.about{
-max-width:800px;
-margin:auto;
-text-align:center;
-color:#ccc;
-line-height:1.8;
-}
-
-.gallery{
+.stories{
+padding:50px;
 display:grid;
 grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
 gap:20px;
 }
 
-.gallery img{
-width:100%;
+.card{
+background:#1e293b;
+padding:20px;
 border-radius:10px;
-transition:0.3s;
 }
 
-.gallery img:hover{
-transform:scale(1.05);
+.card h3{
+color:#38bdf8;
 }
 
-.contact{
+.upload{
+padding:50px;
+background:#020617;
 text-align:center;
+}
+
+input, textarea{
+width:80%;
+padding:10px;
+margin:10px 0;
+border-radius:5px;
+border:none;
 }
 
 footer{
-background:#111;
 text-align:center;
 padding:20px;
+background:#020617;
 color:#aaa;
-}
-
-@media(max-width:768px){
-header{
-padding:15px 20px;
-}
-.hero h2{
-font-size:35px;
-}
 }
 </style>
 </head>
@@ -142,52 +94,46 @@ font-size:35px;
 <body>
 
 <header>
-<h1>YourName</h1>
+<h1>LunaArtSoul</h1>
 <nav>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#portfolio">Portfolio</a>
-<a href="#contact">Contact</a>
+<a href="#">Home</a>
+<a href="#">Stories</a>
+<a href="#">Upload</a>
 </nav>
 </header>
 
-<section class="hero" id="home">
-<h2>I Am Animator & Digital Artist</h2>
-<p>Creating Stunning Animations, Art & Publishing Creative Content</p>
-<a href="#portfolio" class="btn">View My Work</a>
+<section class="hero">
+<h2>Discover & Publish Amazing Stories</h2>
+<p>Read. Write. Get Published.</p>
+<a href="#" class="btn">Start Reading</a>
 </section>
 
-<section id="about">
-<h2 class="section-title">About Me</h2>
-<div class="about">
-<p>
-Hello! I'm a professional Animator, Publisher, and Digital Artist.
-I create high-quality animations, character designs, illustrations,
-and creative digital content. My goal is to bring imagination to life.
-</p>
+<section class="stories">
+<div class="card">
+<h3>The Moon's Secret</h3>
+<p>A fantasy journey beyond the stars...</p>
+</div>
+
+<div class="card">
+<h3>Lost in Shadows</h3>
+<p>A mysterious thriller that keeps you awake...</p>
+</div>
+
+<div class="card">
+<h3>Digital Dreams</h3>
+<p>Where technology meets imagination...</p>
 </div>
 </section>
 
-<section id="portfolio">
-<h2 class="section-title">My Portfolio</h2>
-<div class="gallery">
-<img src="https://via.placeholder.com/400x300" alt="">
-<img src="https://via.placeholder.com/400x300" alt="">
-<img src="https://via.placeholder.com/400x300" alt="">
-<img src="https://via.placeholder.com/400x300" alt="">
-</div>
-</section>
-
-<section id="contact">
-<h2 class="section-title">Contact Me</h2>
-<div class="contact">
-<p>Email: your@email.com</p>
-<p>Instagram: @yourname</p>
-</div>
+<section class="upload">
+<h2>Upload Your Story</h2>
+<input type="text" placeholder="Story Title"><br>
+<textarea rows="5" placeholder="Write your story here..."></textarea><br>
+<button class="btn">Publish</button>
 </section>
 
 <footer>
-© 2026 YourName | All Rights Reserved
+© 2026 LunaArtSoul | Publishing Platform
 </footer>
 
 </body>
